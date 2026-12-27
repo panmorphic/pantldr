@@ -3,6 +3,11 @@
 Commands, configuration, and output schemas may evolve during 0.x development. Entries
 before 0.2.0 record development checkpoints.
 
+## 0.5.2 — Panmorphic License 1.0 — 2026-12-27
+
+- PanTLDR is now source-available under the Panmorphic License 1.0, the Apache License 2.0 with additional
+  conditions. Releases up to 0.5.1 stay under Apache-2.0. Nothing else changed.
+
 ## 0.5.1 — summaries that finish their sentences
 
 - A claim can now be 512 bytes long instead of 320, and the model is told to write complete

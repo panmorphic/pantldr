@@ -287,7 +287,11 @@ To cite PanTLDR in your work, use GitHub's **Cite this repository** button on [t
 
 ## License
 
-Apache License 2.0. See [LICENSE](https://github.com/panmorphic/pantldr/blob/main/LICENSE) and [NOTICE](https://github.com/panmorphic/pantldr/blob/main/NOTICE).
+PanTLDR is source-available under the [Panmorphic License 1.0](https://github.com/panmorphic/pantldr/blob/main/LICENSE), the Apache License 2.0 with additional conditions.
+It is free for individuals, for organizations with fewer than 100 people and less than 1,000,000 US dollars in yearly revenue,
+and for noncommercial research and teaching. Other use needs a separate license, and nobody may sell it.
+
+See also the [NOTICE](https://github.com/panmorphic/pantldr/blob/main/NOTICE).
 
 Part of Panmorphic. Questions: contact@pancode.dev
 

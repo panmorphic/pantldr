@@ -834,7 +834,7 @@ def test_pancode_pack_pins_this_release_and_classes_the_served_tool_read():
     assert (pack / "LICENSE").read_bytes() == (ROOT / "LICENSE").read_bytes()
     assert (pack / "NOTICE").read_bytes() == (ROOT / "NOTICE").read_bytes()
     assert plugin["version"] == __version__
-    assert plugin["license"] == project["project"]["license"] == "Apache-2.0"
+    assert plugin["license"] == project["project"]["license"] == "LicenseRef-Panmorphic-1.0"
     assert plugin["description"] == project["project"]["description"]
     assert list(servers) == ["pantldr"]
     server = servers["pantldr"]

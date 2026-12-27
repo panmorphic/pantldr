@@ -18,9 +18,9 @@ contact:
     affiliation: Panmorphic
 repository-code: "https://github.com/panmorphic/pantldr"
 url: "https://pypi.org/project/pantldr/"
-license: Apache-2.0
-version: "0.5.1"
-date-released: "2026-12-23"
+license-url: "https://github.com/panmorphic/pantldr/blob/main/LICENSE"
+version: "0.5.2"
+date-released: "2026-12-27"
 keywords:
   - "summarization"
   - "document analysis"

@@ -4,7 +4,7 @@ dynamic = ["version"]
 description = "PanTLDR turns a file, folder, archive or documentation URL into a short brief whose claims link back to their evidence."
 readme = "README.md"
 requires-python = ">=3.12"
-license = "Apache-2.0"
+license = "LicenseRef-Panmorphic-1.0"
 license-files = ["LICENSE", "NOTICE"]
 authors = [{ name = "Anthony Kougkas" }]
 keywords = [
