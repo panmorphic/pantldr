@@ -1,14 +1,8 @@
 ---
 name: pantldr
 description: "Grounded evidence for local files, folders and mixed-format collections from PanTLDR's native extractors: spreadsheet formula graphs, dataset structure, document and code units, cross-file links, and named gaps, every unit addressed to its source, under an exact output budget. Use it to learn what a source means before answering from it. Not for editing or converting files."
-triggers:
-  - what does this folder contain
-  - summarize these files with citations
-  - what does this spreadsheet compute
-  - which inputs drive this workbook
-  - what is in this dataset
-  - how do these documents relate
-  - what does this source not document
+metadata:
+  pancode-triggers: "what does this folder contain; summarize these files with citations; what does this spreadsheet compute; which inputs drive this workbook; what is in this dataset; how do these documents relate; what does this source not document"
 ---
 
 # PanTLDR evidence, your prose
