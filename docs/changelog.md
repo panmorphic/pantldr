@@ -3,6 +3,11 @@
 Commands, configuration, and output schemas may evolve during 0.x development. Entries
 before 0.2.0 record development checkpoints.
 
+## 0.5.3 — Skill triggers in PanCode — 2026-12-27
+
+- PanCode now reads the phrases that start the PanTLDR skill. They stood in a field PanCode ignores, so it showed a
+  warning and did not use them. The program itself did not change.
+
 ## 0.5.2 — Panmorphic License 1.0 — 2026-12-27
 
 - PanTLDR is now source-available under the Panmorphic License 1.0, the Apache License 2.0 with additional

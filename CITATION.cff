@@ -19,7 +19,7 @@ contact:
 repository-code: "https://github.com/panmorphic/pantldr"
 url: "https://pypi.org/project/pantldr/"
 license-url: "https://github.com/panmorphic/pantldr/blob/main/LICENSE"
-version: "0.5.2"
+version: "0.5.3"
 date-released: "2026-12-27"
 keywords:
   - "summarization"
